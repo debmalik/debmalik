@@ -1,7 +1,7 @@
 <h1 align="left">Hi 👋, I'm Debjyoti Malik</h1>
 <h3 align="left">A passionate Full Stack developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=debmalik&label=Profile%20views&color=0e75b6&style=flat" alt="debmalik" /> </p>
+
 
 - 🌱 I’m currently learning **DevOps**
 
